@@ -1,3 +1,4 @@
+Link do site: https://curriculogenerator.vercel.app/
 # Gerador de Currículo Online
 
 Este projeto é um gerador de currículo (CV) simples e funcional, construído com **HTML**, **CSS** e **JavaScript puro**, sem frameworks. A aplicação permite que o usuário insira seus dados pessoais, habilidades, experiências profissionais e formações acadêmicas, visualize o currículo em tempo real, e exporte o resultado.
